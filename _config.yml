@@ -4,18 +4,26 @@ logo: "/images/picture.png?raw=true"
 
 description:
   <p align="center">
-  <a href="Portfolio-datatalking/pdf/resume.pdf">Resume</a> |
+  <b>Senior Software Engineer · Databases, Data Pipelines, Distributed &amp; GPU Systems</b>
+  </p>
+  <p align="center">
+  <a href="pdf/resume_2023.pdf">Resume</a> |
   <a href="https://www.linkedin.com/in/andrewschell/">LinkedIn</a> |
   <a href="https://github.com/datatalking">GitHub</a>
   </p>
-  
+
   <p align="justify">
-  
-  I've been fortunate to have contributed to many design challenges over the years. From the concrete foundation work for Safeco Baseball Field in Seattle with NBBJ Architects, the F22 Raptor for Northrup Gruman, 777 / 787 redesign for Boeing, the Intel Celeron multi-core processor chip 'Tiger Cage' redesign, and improving user adoption by 62% for Country Financials implementation of Sunguard/Blackrock financial planning software "Planning Station".
-  
-  I have a BSc in Data Analytics focusing on natural language processing. I'm studying SQL under Professor Jennifer Widom at Stanford Edx, and studying for my MicroMasters at MITx for Statistics and Data Science.
-  
-  Planning to attend the University of Washington Ph.D. program for Computational Linguistics under Professor Fei Xia and Emily M. Bender.
+
+  Chief Data Officer at MADD Kitchen and Founder of Your Data Talking, with 19 years working across data engineering,
+  analytics, and NLP. I architect data infrastructure, build and host custom LLMs on private GPU, lead ETL pipelines
+  at petabyte scale, and advise startups and nonprofits on data strategy.
+
+  Current work includes LatentProt — a 52 PB open biomedical research database spanning 176 sources — and a GIS
+  database migration consolidating 47 APIs across three legacy state government systems. I respond to production
+  incidents (most recently CVE-2025-55182 on IBM Code Engine) and support CEO GTM and investor pitch meetings.
+
+  BSc in Data Analytics (Bellevue College), MicroMasters in Statistics and Data Science (MITx, in progress), and
+  Databases coursework at Stanford Lagunita. Mentor at Seattle PuPPy (Puget Sound Python Users Group).
   <br><br>
   </p>
 

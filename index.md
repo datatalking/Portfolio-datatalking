@@ -1,157 +1,136 @@
 # Portfolio
+
 ---
+
+## Recent Work
+
+### LatentProt – Biomedical Research Database
+
+Built a license-checked catalogue of open biomedical data: a **52 PB** research database spanning 176 sources and
+82 commercial-use licences, with a **54 ms** website response time. Covers antibodies, nanobodies, RNA, enzymes, and
+protein-protein interactions (40,522 antibody-antigen matches).
+
+Stack: Python ETL, Parquet, SQLite, Apache Airflow, ESM-2 embeddings.
+
+[latentprot.com](https://latentprot.com) · [GitHub](https://github.com/datatalking)
+
+---
+
+### MADD-BUTLER – Custom Hospitality LLM
+
+Built and privately hosted a GPU system running a custom-tuned multistate LLM for hospitality clients (Four Seasons,
+Hilton, Marriott) with a **30-second guaranteed response** at **300 Butler calls per hour**. Architected on-prem
+microservices deployed across 3 states. Purpose: reduce employee turnover and improve margin.
+
+**Incident Response – Nov 2026:** Decoded and contained a React2Shell (CVE-2025-55182) attack on a client's
+Next.js 15.2.4 frontend on IBM Code Engine — took the app private, patched to Next.js 15.2.9, patched a second
+frontend, and migrated Redis to a new instance rotating 31 credential keys. Payment keys held in backend secrets
+were not exposed.
+
+---
+
+### WA State County Road Adjustment Board – GIS Migration
+
+Leading architectural design and implementation of a unified GIS database migration, consolidating **47 APIs** across
+three legacy state government systems into a modern, scalable architecture.
+
+---
+
+### SURF Incubator – Business Intelligence
+
+Developed three tiers of revenue for GTM strategy, performance monitoring, market analysis, and operations analytics.
+Recruited a council of 4 startup founders reporting to the CEO on scalability and automation. Supported $70,000+
+monthly revenue infrastructure across 1,000 corporate offsites and private events.
+
+---
+
 ## Natural Language Processing
 
-### Twitter Sentiment Analysis: Lets Make Friends
-### 1 of 7
+### BERT-ERNIE: Emotional Recognition NLP Engine
 
-The [Let's Make (Twitter) Friends in Seattle](https://www.eventbrite.com/e/lets-make-twitter-friends-tickets-27060418440)hackathon was hosted by a Institute for Systems Biology  in Seattle to encourage python users on writing useful 
-code 
-integrating API calls and AWS hosting.
-AWARD: First Prize Most Entertaining and Useful Social Media Engagement.
+An Emotional Recognition Natural Language Intelligence Engine (ERNIE) built on BERT (Bidirectional Encoder
+Representations from Transformers). Goal: understand emotional intent and causality from conversational logs, with
+applications in hospitality, healthcare, and customer service.
 
-[KimBot](https://github.com/datatalking/Kimbot)
-An early adopter of technology gets to enjoy the fruit of their labor much earlier in the project and this creates a 
-path forward on other projects use extensable and economically viable methods of using data.
+[GitHub](https://github.com/datatalking) · [Semantic Scholar Reference](https://www.semanticscholar.org/paper/A-Smart-Chatbot-Architecture-based-NLP-and-Machine-Ayanouz-Abdelhakim/15cbcf124c3b385b605005c37b0da384ba1d1e02)
 
-Our shared idea was expanded upon in a [2018 Paper](https://www.researchgatenet/publication/317977462_Predicting_TV_programme_audience_by_using_twitter_based_metrics) that was trained 
-using crawled data 
-from television programs
-<img src="images/v2/Twitter_Kimbot/Twitter-Vigilance-Architecture.png"/>
+<img src="images/BERT-classification.png"/>
+<img src="images/finetuning-bert.png"/>
 
-What started as an chatbot that would immitate Kim Kardashian stalled out as 82% of her conversation were hair, 
-clothes and her butt which were not interesting. So over the weekend we evolved this into a hackathon winning Markov 
-inspired chatbot
-trained and hosted on AWS EC2 micro 
-instance using publicly available twitter training data from Silicon Valley and Tweets from Startups and 
-@marvelavengers accounts to make traffic alerts more fun.
+---
 
-()
-We trained a Markov agent on episodes of Silicon Valley and Tweets from Startups that were mashed with 
-@marvelavengers to 
-automatically 
-generate computationally efficient 
-replacement 
-texts that increase engagement and transform (otherwise) mundane Traffic (noisy) reports into engaging, educational 
-social media engagement for about $12 a month in AWS charges.
+### Recruiterless.ai – Automated Resume Processing
 
+BERT NLP pipeline automating **27.8 hours/month** (62%) of the recruiting process with **91.8% resume data
+accuracy**. Optimized AWS pipeline with potential to save **$146,000**. Led a team of five with weekly virtual
+standups.
 
-<img src="images/v2/Twitter_Kimbot/5C6674FE-F1C8-4EAC-B41E-2A051556AE04_1_105_c.jpeg"/>
-https://s3-us-west-2.amazonaws.com/justindevelopspublic/aws-puppy-20160910.pdf
-tinyurl.com/j8d53vs
-@Justin_Devs
+[GitHub](https://github.com/datatalking/Rankup)
 
+---
 
-### RankUp: Lets Find Jobs
-### 2 of 7
+### Twitter Sentiment Analysis: KimBot
 
-The hackathon was hosted by a lifescience company in Seattle to encourage API education.
+**First Prize – Most Entertaining and Useful Social Media Engagement** at the ISB Seattle hackathon.
 
-[KimBot](https://github.com/datatalking/Rankup)
-- "# TODO add video"
-- "# TODO update codebase"
-- "# TODO update model to BERTnERNIE"
+Trained a Markov chain model on Silicon Valley episodes and startup tweets to generate automated, engaging social
+media content — transforming mundane traffic reports into shareable posts. Hosted on AWS EC2 for ~$12/month.
 
+The model's output inspired a [2018 academic paper](https://www.researchgate.net/publication/317977462_Predicting_TV_programme_audience_by_using_twitter_based_metrics)
+on predicting TV audience engagement from Twitter metrics.
 
+[GitHub – KimBot](https://github.com/datatalking/Kimbot)
 
+<img src="images/v2/Twitter_Kimbot/A7673217-E6FC-47BD-A1FF-56DB8BC7A22F_1_105_c.jpeg"/>
 
-### MATH341: Statistical t-test implementation
-### 1 of 7
-t-test gif here
-My complete implementation of assignments and projects in [***MATH341: Applied Statistical Methods I***](https://catalog.bellevuecollege.edu/preview_course_nopop.php?catoid=5&coid=17895) by Bellevue College (Winter, 2021)
-([GitHub](https://github.com/datatalking/CS224n-NLP-Assignments/tree/master/assignments/a3))
+---
 
-### MATH340: Automated K-Means Computation
-### 3 of 7
-KMEANS GIF here
+## Data Engineering
 
-### Multi-Environment bug in Python 3.7
-### 4 of 7
-Fixed bug in Python 3.7 for multi-environment computation.
-bug list or other GIF here
-cihwof-vyvteS-9matre
+### Morningstar API + SQL Database Integration
+
+Enhanced the deprecated Morningstar.com and NASDAQ API codebase, automating SQL database setup and expanding
+financial data source compatibility to include Tiingo, IEX, Alpha Vantage, FRED (St. Louis FED), Yahoo Finance,
+and 10+ additional providers via Pandas Datareader.
+
+[GitHub – mstables contributor](https://github.com/caiobran/mstables)
+
+---
+
+### Green Drop Garage – ETL Migration
+
+Engineered a full ETL funnel pipeline connecting multi-office data to a central database across a multi-cloud
+architecture. Migrated years of CRM, marketing, sales, scheduling, billing, and tax data into a unified system.
+Wrote initial AWS Glacier backup pipeline integrated with Google Analytics, GCP BigQuery, and Zoho CRM.
+
+---
+
+## Statistics & Analysis
+
+### MATH341: Statistical t-test Implementation
+
+Complete implementation of assignments and projects in
+[MATH341: Applied Statistical Methods I](https://catalog.bellevuecollege.edu/preview_course_nopop.php?catoid=5&coid=17895)
+at Bellevue College (Winter 2021) — including hypothesis testing frameworks, t-test implementations, and statistical
+analysis pipelines in Python.
+
+[GitHub](https://github.com/datatalking/CS224n-NLP-Assignments/tree/master/assignments/a3)
+
+---
+
+### Automated K-Means Computation
+
+Open-source implementation of automated K-means clustering for unbiased data exploration and automated reporting,
+developed as part of MATH340: Applied Statistical Methods.
+
+---
+
+## Open Source Contributions
+
+### Python Constants – Multi-Environment Bug Fix (Python 3.7)
+
+Identified and resolved a Python 3.7 multi-environment computation bug blocking the migration of **11 TB of data**.
+Contributed a PR to the [constants](https://github.com/3kwa/constants) repository updating `tox.ini` to restore
+Python 3.3–3.7 compatibility, unblocking the production pipeline.
+
 [Python Constants Contributor](https://github.com/3kwa/constants)
-In October 2022 python 3.7 was being deprecated I had terabytes of data that needed to be migrated and requiring a 
-tool on 
-Python 
-3.7 
-while using a multi-environment that I was migrating but the code wasn't working. After searching I 
-found the repo for constants thankfully was written in python and once I was able to dig into the code base it was 
-found that the `TOX.ini` file was only updated through python 3.3 a PR was submitted and I was able to process 11 
-terrabytes of data and while python 3.7 is officially deprecated I can still use  it on select tools. Future updates 
-are in the que to update this tool through Python 3.10
-
-### Morningstar API integration with SQL database bug
-### 5 of 7
-MORNINGSTAR LOGO here
-
-[Mstables Contributor](https://github.com/caiobran/mstables)
-Webscraping and datamining the Morningstar.com API was a 
-natural starting point for my algorithm trading project. Expanding upon [Caiobran](https://github.
-com/caiobran/mstables) we automated the SQL database and are now working to expand financial source data to include 
-any existing flatfile or databases and the suite of tools from [Panda Datareader](https://github.com/pydata/pandas-datareader)
-1. [Tiingo](https://pandas-datareader.readthedocs.io/en/latest/remote_data.html#remote-data-tiingo)
-2. [IEX](https://github.com/iexcloud)
-3. [Alpha Vantage](https://www.alphavantage.co/documentation),
-4. [Econdb](https://www.econdb.com/series/RGDPUS/)
-5. [Enigma](https://developers.enigma.com/reference/authentication),
-6. [Quandl](https://data.nasdaq.com)
-7. [St.Louis FED (FRED)]()
-8. [Kenneth French’s data library](http://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html)
-9. [World Bank]()
-10. [OECD]()
-11. [Eurostat]()
-12. [Thrift Savings Plan]()
-13. [Nasdaq]()
-14. [Stooq]()
-15. [MOEX]()
-16. [Naver Finance]()
-17. [Yahoo Finance]()
-
-Collaborating with We have been udating the 
-repo 
-with 
-database fixes, 
-automating the testing, ingestion 
-
-
-### MATH340: Automated K-Means Computation
-### 6 of 7
-
-FUTURE
-### DA460: Implementation of Bert Glove Transformer for Resume ingestion
-### 7 of 7
-
-What started as an expansion upon my early work in Chatbots evolved to need a more efficent solution found in a hybrid 
-implementation of 
-Hugging Face 
-BERT 
-model for 
-expansion to an NLP chatbot for a 
-class 
-project 
-soon grew to beyond the 
-scope and lack of GPU access. BERT stands for Bidirectional Encoder 
-Representations 
-from Transformer
-ERNIE is my prototype Emotional Recognition Natural Language Intelligence Engine
-BERT-ERNIE gif
-As part of my research for Machine Learning is to build a model that can process and understand emotional intent or 
-causality from conversational logs with people.
-
-<img src="images/v2/Twitter_Kimbot/Screen Shot 2023-08-26 at 6.55.31 PM.png"/>
-
-
-### DA460: Testing of Bert-Ernie Glove Transformer 
-### 8 of 7
-
-### References:
-- Smarter Healthcare Chatbots as functional architecture is presented that is proposed to build an intelligent chatbot 
-  for 
-  health care assistance 
-based on deep learning models
-
-[Semantic Scholar - Smart NLP Architecture](https://www.semanticscholar.
-org/paper/A-Smart-Chatbot-Architecture-based-NLP-and-Machine-Ayanouz-Abdelhakim
-/15cbcf124c3b385b605005c37b0da384ba1d1e02)
-<img src="images/v2/Twitter_Kimbot/3-Figure1-1.png"/>
